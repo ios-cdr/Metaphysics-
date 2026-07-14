@@ -3,11 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Metaphysics Mastery Quiz</title>
+    <title>Metaphysics Deep Dive Quiz</title>
     <!-- Tailwind CSS for modern mobile-responsive UI -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- FontAwesome for clean icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-font-awesome/6.4.0/css/all.min.css">
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
         body {
@@ -26,7 +24,7 @@
                 <h1 class="text-lg font-bold bg-gradient-to-r from-indigo-400 to-violet-400 bg-clip-text text-transparent">Metaphysics Quiz</h1>
             </div>
             <div id="progress-text" class="text-xs font-semibold text-slate-400 bg-slate-800 px-2.5 py-1 rounded-full">
-                Loading...
+                Ready
             </div>
         </div>
     </header>
@@ -46,14 +44,14 @@
                 <!-- Start Screen -->
                 <div id="start-screen" class="text-center py-6">
                     <div class="w-20 h-20 bg-indigo-500/10 rounded-full flex items-center justify-center mx-auto mb-6 text-4xl border border-indigo-500/20">
-                        🔭
+                        🎓
                     </div>
-                    <h2 class="text-2xl font-extrabold text-white mb-3">Explore the Nature of Reality</h2>
+                    <h2 class="text-2xl font-extrabold text-white mb-3">The Metaphysics Deep-Dive</h2>
                     <p class="text-slate-400 mb-8 text-sm leading-relaxed">
-                        Test your understanding across the 8 foundational branches of metaphysics, including the nature of Being, the mind-body problem, universals, and free will.
+                        An advanced, 24-question academic challenge spanning the 8 core areas of metaphysics. Test your understanding of Being, free will, the mind-body connection, and reality.
                     </p>
                     <button id="start-btn" class="w-full py-4 bg-gradient-to-r from-indigo-500 to-violet-500 hover:from-indigo-600 hover:to-violet-600 text-white font-bold rounded-xl transition duration-200 transform active:scale-95 shadow-lg shadow-indigo-500/20">
-                        Begin Journey
+                        Begin Examination
                     </button>
                 </div>
 
@@ -71,10 +69,10 @@
 
                     <!-- Options Stack -->
                     <div id="options-container" class="space-y-3">
-                        <!-- Dynamic options will be injected here -->
+                        <!-- Dynamic options -->
                     </div>
 
-                    <!-- Feedback / Explanation Box (Hidden initially) -->
+                    <!-- Feedback Box -->
                     <div id="feedback-box" class="mt-6 p-4 rounded-xl border hidden transition-all duration-300">
                         <div class="flex items-center gap-2 mb-2">
                             <span id="feedback-icon" class="text-lg"></span>
@@ -95,12 +93,12 @@
                     <div class="w-24 h-24 rounded-full flex items-center justify-center mx-auto mb-6 text-3xl font-extrabold border-4 border-slate-800 relative" id="score-ring">
                         <span id="score-pct" class="text-white">0%</span>
                     </div>
-                    <h2 id="score-headline" class="text-2xl font-bold text-white mb-2">Well Done!</h2>
+                    <h2 id="score-headline" class="text-2xl font-bold text-white mb-2">Evaluation Complete</h2>
                     <p id="score-sub" class="text-slate-400 text-sm max-w-sm mx-auto mb-8">
-                        You scored 0 out of 8 questions.
+                        You scored 0 out of 24.
                     </p>
                     <button id="restart-btn" class="w-full py-4 bg-slate-800 hover:bg-slate-700 text-white font-semibold rounded-xl transition duration-200 border border-slate-700 active:scale-95">
-                        Retake Quiz
+                        Restart Deep-Dive
                     </button>
                 </div>
 
@@ -110,100 +108,290 @@
 
     <!-- Footer -->
     <footer class="py-6 border-t border-slate-900 text-center text-xs text-slate-500">
-        Designed for thinkers of reality.
+        Constructed for Metaphysical Inquiry.
     </footer>
 
     <!-- Interactive Logic -->
     <script>
-        // 1. Complete Metaphysics Quiz Data Base
         const quizData = [
+            // ==================== TOPIC 1: Meaning, Nature & Scope ====================
             {
                 category: "1. Meaning, Nature & Scope",
-                question: "Which of the following best defines the primary scope of 'Metaphysics' as originally structured in philosophy?",
+                question: "In Metaphysics, what is the key difference between 'General Metaphysics' (Ontology) and 'Special Metaphysics'?",
                 options: [
-                    { text: "The empirical collection of data regarding the natural and physical world.", isCorrect: false },
-                    { text: "The study of the fundamental nature of reality, exploring concepts of being, existence, and what lies beyond the physical.", isCorrect: true },
-                    { text: "An inquiry dedicated purely to the mathematical properties of logic.", isCorrect: false },
-                    { text: "The critical critique of political and sociological power structures.", isCorrect: false }
+                    { text: "General Metaphysics studies specific physical laws, while Special Metaphysics studies evolutionary biology.", isCorrect: false },
+                    { text: "General Metaphysics explores Being as such, whereas Special Metaphysics tackles specific non-physical entities like the Soul, Cosmos, and God.", isCorrect: true },
+                    { text: "General Metaphysics is purely mathematical, while Special Metaphysics is strictly linguistic.", isCorrect: false },
+                    { text: "There is no recognized academic distinction between the two branches.", isCorrect: false }
                 ],
-                explanation: "The word 'metaphysics' comes from ancient Greece, meaning 'after/beyond physics'. It deals with foundational questions about reality that empirical science alone cannot answer—such as why something exists rather than nothing."
+                explanation: "Classified since Christian Wolff, General Metaphysics (Ontology) asks what it means 'to be' in the most generic sense. Special Metaphysics divides into rational theology (God), cosmology (the world), and psychology (the soul)."
+            },
+            {
+                category: "1. Meaning, Nature & Scope",
+                question: "Logical Positivists (like A.J. Ayer) famously mounted a fierce critique against metaphysics. What was their core argument?",
+                options: [
+                    { text: "They argued metaphysical statements are morally corrupting.", isCorrect: false },
+                    { text: "They argued metaphysical claims are literally meaningless because they cannot be empirically verified or logically proven.", isCorrect: true },
+                    { text: "They claimed metaphysics was too simple to be considered a real science.", isCorrect: false },
+                    { text: "They believed metaphysics should be combined with physical chemistry.", isCorrect: false }
+                ],
+                explanation: "Under the Verification Principle, Logical Positivists argued that if a statement is neither a logical tautology (like math) nor empirically verifiable (like science), it has no literal cognitive meaning. Thus, they dismissed metaphysics as mere 'nonsense'."
+            },
+            {
+                category: "1. Meaning, Nature & Scope",
+                question: "How does 'Descriptive Metaphysics' differ from 'Revisionary Metaphysics' according to P.F. Strawson?",
+                options: [
+                    { text: "Descriptive maps our actual structure of thought about the world, while Revisionary attempts to produce a better, completely new structure.", isCorrect: true },
+                    { text: "Descriptive is purely historical, while Revisionary is focused on future space exploration.", isCorrect: false },
+                    { text: "Descriptive relies on natural science, whereas Revisionary relies on divine revelation.", isCorrect: false },
+                    { text: "They are identical approaches, simply named differently in continental Europe.", isCorrect: false }
+                ],
+                explanation: "P.F. Strawson split metaphysics into descriptive (describing the conceptual schema we actually use to navigate reality) and revisionary (trying to alter or replace our conceptual framework with a more logically perfect one)."
+            },
+
+            // ==================== TOPIC 2: Basic Issues or Problems ====================
+            {
+                category: "2. Basic Issues & Problems",
+                question: "The 'Problem of Mereology' in metaphysics deals primarily with which basic question?",
+                options: [
+                    { text: "How words gain objective, unchangeable meaning.", isCorrect: false },
+                    { text: "The relationship between parts and the wholes they make up.", isCorrect: true },
+                    { text: "The ethical status of personal relationships in physical space.", isCorrect: false },
+                    { text: "The mathematical calculation of geometric dimensions.", isCorrect: false }
+                ],
+                explanation: "Mereology is the formal study of parts and wholes. It asks difficult questions, such as: Does a table actually exist as a new entity, or is it merely 'atoms arranged table-wise'?"
             },
             {
                 category: "2. Basic Issues & Problems",
-                question: "What is considered a central problem in metaphysics regarding the structure of change?",
+                question: "What is the metaphysical core of the 'Ship of Theseus' paradox?",
                 options: [
-                    { text: "How an object can undergo change over time but still remain the 'same' identical entity.", isCorrect: true },
-                    { text: "The practical struggle of calculating thermal changes in chemical compounds.", isCorrect: false },
-                    { text: "Designing psychological frameworks to manage emotional transitions.", isCorrect: false },
-                    { text: "The legal definition of change in contracts.", isCorrect: false }
+                    { text: "Calculating the volume of ancient wooden vessels.", isCorrect: false },
+                    { text: "Determining whether an object's identity is defined by its material components or its structural organization.", isCorrect: true },
+                    { text: "The historical tracking of wooden trade ships in the Aegean sea.", isCorrect: false },
+                    { text: "A legal dispute over the ownership of modified property.", isCorrect: false }
                 ],
-                explanation: "This is known as the problem of identity over change (popularized by the Ship of Theseus). Metaphysicians struggle to define what keeps an object identical to itself if all its physical parts are eventually replaced."
+                explanation: "If every single wooden plank of a ship is replaced one by one, is it still the same ship? If you construct a new ship out of the discarded original planks, which one is the *real* Ship of Theseus? It forces us to define identity."
+            },
+            {
+                category: "2. Basic Issues & Problems",
+                question: "Which metaphysical stance asserts that time is a flat, four-dimensional block where past, present, and future are all equally real?",
+                options: [
+                    { text: "Presentism", isCorrect: false },
+                    { text: "Eternalism (The Block Universe)", isCorrect: true },
+                    { text: "The Growing Block View", isCorrect: false },
+                    { text: "Temporal Nihilism", isCorrect: false }
+                ],
+                explanation: "Eternalism claims that time is like space; just because you are 'here' doesn't mean 'there' doesn't exist. Similarly, the 'now' is just a perspective—the past and future are fully real locations in the space-time block."
+            },
+
+            // ==================== TOPIC 3: The Problem of Being ====================
+            {
+                category: "3. The Problem of Being",
+                question: "How does 'Monism' differ from 'Pluralism' on the metaphysical question of Being?",
+                options: [
+                    { text: "Monism asserts reality is ultimately made of one fundamental substance, while Pluralism asserts it is composed of multiple independent substances.", isCorrect: true },
+                    { text: "Monism believes in one god, while Pluralism believes in multiple gods.", isCorrect: false },
+                    { text: "Monism is a moral framework, while Pluralism is purely political.", isCorrect: false },
+                    { text: "Monism denies the existence of physical matter, whereas Pluralism accepts it.", isCorrect: false }
+                ],
+                explanation: "Monists (like Spinoza or Parmenides) argue that everything that exists is part of a single, unified reality. Pluralists argue that reality is built out of many distinct, fundamental components."
             },
             {
                 category: "3. The Problem of Being",
-                question: "In fundamental ontology, how did Martin Heidegger formulate the core 'Problem of Being'?",
+                question: "What is 'Ontological Commitment' in analytic metaphysics?",
                 options: [
-                    { text: "As the distinction between the physical brain and the abstract consciousness.", isCorrect: false },
-                    { text: "By focusing entirely on the biological processes of live organisms.", isCorrect: false },
-                    { text: "As 'the question of the meaning of Being'—distinguishing between specific entities and the ground of Being itself.", isCorrect: true },
-                    { text: "By asserting that 'Being' is merely a grammatical illusion with no real meaning.", isCorrect: false }
+                    { text: "A ethical promise to preserve biological life.", isCorrect: false },
+                    { text: "The entities one must accept as existing in order for their theories or assertions to be true.", isCorrect: true },
+                    { text: "A psychological bias toward believing in physical objects.", isCorrect: false },
+                    { text: "The legal responsibility of scientific institutions.", isCorrect: false }
                 ],
-                explanation: "Heidegger called this the 'ontological difference'. He argued that Western philosophy forgot to ask what it actually means for *anything* to exist (Being), focusing instead only on individual things that do exist (beings)."
+                explanation: "Coined by Willard Van Orman Quine, ontological commitment is what your language 'forces' you to admit exists. If you say 'there are some prime numbers,' you are ontologically committed to the existence of numbers."
             },
             {
-                category: "4. Universals and Particulars",
-                question: "How does the philosophical school of 'Nominalism' resolve the Problem of Universals?",
+                category: "3. The Problem of Being",
+                question: "Parmenides and Heraclitus offered radically contrasting views on Being. What was Heraclitus's core thesis?",
                 options: [
-                    { text: "It claims that universals (like 'redness') are real, physical things existing in another dimension.", isCorrect: false },
-                    { text: "It states that universals exist only as names or mental concepts, and only individual 'particulars' truly exist.", isCorrect: true },
-                    { text: "It argues that everything in the universe belongs to a single, undivided consciousness.", isCorrect: false },
-                    { text: "It denies the existence of physical objects altogether.", isCorrect: false }
+                    { text: "That Being is completely static, eternal, and unchanging.", isCorrect: false },
+                    { text: "That ultimate reality is defined by constant change and flux ('everything flows').", isCorrect: true },
+                    { text: "That nothing exists at all, and even if it did, we could not know it.", isCorrect: false },
+                    { text: "That reality is composed of tiny, indivisible physical particles called atoms.", isCorrect: false }
                 ],
-                explanation: "Nominalism (from Latin 'nomen', meaning 'name') argues that properties like 'redness' don't have an independent existence. Only individual red objects exist; 'redness' is just a convenient mental label we use to group them."
+                explanation: "While Parmenides argued that change is an illusion and Being is static, Heraclitus famously argued that change is the fundamental law of the universe (symbolized by fire), stating you cannot step into the same river twice."
+            },
+
+            // ==================== TOPIC 4: Universals and Particulars ====================
+            {
+                category: "4. Universals & Particulars",
+                question: "In the debate on universals, what is 'Platonic Realism'?",
+                options: [
+                    { text: "The belief that abstract universals (like 'Justice' or 'Circularty') have a real, mind-independent existence in a non-physical realm of Forms.", isCorrect: true },
+                    { text: "The idea that only what can be measured with physical tools is real.", isCorrect: false },
+                    { text: "The theory that universals are merely cultural conventions with no objective basis.", isCorrect: false },
+                    { text: "The rejection of mathematics in favor of physical sensory experience.", isCorrect: false }
+                ],
+                explanation: "Platonic Realism posits that the physical objects we see are imperfect copies of perfect, immutable, non-physical 'Forms' (Universals) that exist in a transcendent realm."
+            },
+            {
+                category: "4. Universals & Particulars",
+                question: "How does 'Conceptualism' navigate the Middle Ground between Platonic Realism and Nominalism?",
+                options: [
+                    { text: "It asserts that universals exist, but only as mental concepts formed by our minds through abstraction.", isCorrect: true },
+                    { text: "It claims universals exist as physical atoms floating in space.", isCorrect: false },
+                    { text: "It denies both minds and external realities exist.", isCorrect: false },
+                    { text: "It asserts that everything is purely linguistic and has no relation to thought.", isCorrect: false }
+                ],
+                explanation: "Conceptualism (championed by thinkers like Peter Abelard) says universals aren't independent entities in a cosmic realm (Realism), nor are they just empty words (Nominalism). They are real structures of human thought."
+            },
+            {
+                category: "4. Universals & Particulars",
+                question: "What is a 'Trope' in modern metaphysical theories of properties?",
+                options: [
+                    { text: "A recurring literary device used in ancient philosophy.", isCorrect: false },
+                    { text: "A particular, localized instance of a property (e.g., the specific redness of *this* apple).", isCorrect: true },
+                    { text: "An illusion caused by light reflecting off physical materials.", isCorrect: false },
+                    { text: "A logical fallacy where a speaker contradicts themselves.", isCorrect: false }
+                ],
+                explanation: "Trope theory attempts to solve the problem of properties without universals by arguing that properties are particular, distinct instances. The redness of this apple is a unique, concrete entity belonging only to this apple."
+            },
+
+            // ==================== TOPIC 5: The Problem of Appearance ====================
+            {
+                category: "5. Appearance vs. Reality",
+                question: "In John Locke's epistemology, what is the difference between Primary and Secondary qualities?",
+                options: [
+                    { text: "Primary qualities are subjective (color, taste), while secondary qualities are objective physical properties (size, motion).", isCorrect: false },
+                    { text: "Primary qualities are objective properties inherent in the object (extension, shape), while secondary qualities are subjective sensations produced in us (color, sound).", isCorrect: true },
+                    { text: "Primary qualities are spiritual, while secondary qualities are biological.", isCorrect: false },
+                    { text: "Primary qualities are discovered through logic, while secondary are discovered through emotion.", isCorrect: false }
+                ],
+                explanation: "Locke argued that physical objects have primary qualities (like bulk, figure, motion) which exist in the object itself. Secondary qualities (like redness, sweetness, or coldness) are just powers in the object to produce sensations in our minds."
             },
             {
                 category: "5. Appearance vs. Reality",
-                question: "Immanuel Kant split our experience of reality into two realms. What term did he use to describe reality as it exists in itself, independent of our perception?",
+                question: "What is the ultimate conclusion of F.H. Bradley's metaphysical work 'Appearance and Reality'?",
                 options: [
-                    { text: "The Phenomenal realm", isCorrect: false },
-                    { text: "The Existential plane", isCorrect: false },
-                    { text: "The Noumenal realm (things-in-themselves)", isCorrect: true },
-                    { text: "The Absolute Idea", isCorrect: false }
+                    { text: "Our everyday sensory experience reveals the absolute truth of physical matter.", isCorrect: false },
+                    { text: "Everything we perceive as appearance (time, space, relations) is full of self-contradiction, and ultimate reality must be an undivided, harmonious Absolute.", isCorrect: true },
+                    { text: "There is no reality; there is only a sequence of completely random appearances.", isCorrect: false },
+                    { text: "Scientific observation is the only path to spiritual enlightenment.", isCorrect: false }
                 ],
-                explanation: "Kant argued we can only perceive things through our senses (phenomena). The actual reality behind those experiences—the thing-in-itself—is the 'noumenon,' which we can never directly access."
+                explanation: "Bradley, a British Idealist, argued that things like relations, space, and time are riddled with logical contradictions when analyzed deeply. Therefore, they are mere 'appearances' of a single, coherent 'Absolute'."
             },
             {
-                category: "6. Mind and Body",
-                question: "Which stance resolves the Mind-Body problem by asserting that mind and matter are not two separate things, but rather two different attributes of a single underlying substance?",
+                category: "5. Appearance vs. Reality",
+                question: "What does 'Direct Realism' (or Naive Realism) claim about our sensory perception of physical objects?",
                 options: [
-                    { text: "Substance Dualism", isCorrect: false },
-                    { text: "Eliminative Materialism", isCorrect: false },
-                    { text: "Neutral Monism / Double-Aspect Theory", isCorrect: true },
-                    { text: "Epiphenomenalism", isCorrect: false }
+                    { text: "We perceive physical objects directly as they are, without any mediating mental representations or ideas.", isCorrect: true },
+                    { text: "We only ever perceive our own internal brain states.", isCorrect: false },
+                    { text: "The physical world is an illusion projected by our personal desires.", isCorrect: false },
+                    { text: "We can only perceive things through mathematical equations.", isCorrect: false }
                 ],
-                explanation: "Often associated with Baruch Spinoza, Neutral Monism states that reality is made of only one substance (monism), which is neither strictly mental nor physical, but exhibits properties of both aspects simultaneously."
+                explanation: "Direct Realism states that the physical world exists independently of our minds, and when we look at a tree, we are directly perceiving the actual tree itself, not just a mental image or representation of it."
+            },
+
+            // ==================== TOPIC 6: The Problem of the Mind and Body ====================
+            {
+                category: "6. Mind & Body",
+                question: "What is the 'Hard Problem of Consciousness' as defined by philosopher David Chalmers?",
+                options: [
+                    { text: "Explaining the mechanical neural pathways that process visual data in the brain.", isCorrect: false },
+                    { text: "Explaining how and why physical brain processes give rise to subjective, first-person inner experiences (qualia).", isCorrect: true },
+                    { text: "Developing complex software that can mimic human conversation perfectly.", isCorrect: false },
+                    { text: "The difficulty of memorizing philosophical texts under pressure.", isCorrect: false }
+                ],
+                explanation: "The 'easy' problems of consciousness deal with cognitive functions (how the brain integrates info, focuses attention). The 'Hard Problem' is explaining why we have subjective experiences (like the actual feeling of cold or redness) accompanying those functions."
             },
             {
-                category: "7. The Problem of Free Will",
-                question: "Which philosophical position asserts that free will and determinism are logically compatible, allowing us to act freely even in a fully causal universe?",
+                category: "6. Mind & Body",
+                question: "How does 'Epiphenomenalism' explain the relationship between the physical brain and the mental mind?",
                 options: [
-                    { text: "Hard Determinism", isCorrect: false },
-                    { text: "Compatibilism (or Soft Determinism)", isCorrect: true },
-                    { text: "Libertarian Incompatibilism", isCorrect: false },
-                    { text: "Fatalism", isCorrect: false }
+                    { text: "The mind controls the brain through non-physical spiritual force.", isCorrect: false },
+                    { text: "The brain causes mental events, but mental events have absolutely no causal power over the physical brain.", isCorrect: true },
+                    { text: "Brain and mind are completely identical in every way.", isCorrect: false },
+                    { text: "The mind is the only thing that exists, and the brain is an illusion.", isCorrect: false }
                 ],
-                explanation: "Compatibilists argue that free will doesn't require magic or breaking the laws of physics. As long as your actions are caused by your own internal desires and choices (rather than external coercion), you are acting freely."
+                explanation: "Epiphenomenalists argue that the mind is a mere 'byproduct' of the brain—like steam rising from a steam engine. The engine (brain) makes the steam (mind), but the steam has no effect on how the engine runs."
+            },
+            {
+                category: "6. Mind & Body",
+                question: "What is 'Category Mistake' as formulated by Gilbert Ryle in his critique of Cartesian Dualism?",
+                options: [
+                    { text: "Using scientific terms to describe religious concepts.", isCorrect: false },
+                    { text: "Treating the mind as if it were a hidden, physical 'thing' inside the body rather than a way of describing behavior.", isCorrect: true },
+                    { text: "Classifying plants as animal species in biology.", isCorrect: false },
+                    { text: "An error in logic when dividing equations.", isCorrect: false }
+                ],
+                explanation: "Ryle ridiculed Dualism as the 'Dogma of the Ghost in the Machine'. He argued that saying the 'mind' is a separate substance hidden in the body is like touring a university's libraries, offices, and playing fields, and then asking, 'But where is the university?'"
+            },
+
+            // ==================== TOPIC 7: The Problem of Free Will ====================
+            {
+                category: "7. Free Will",
+                question: "How does 'Libertarianism' (in the free will debate) differ from 'Hard Determinism'?",
+                options: [
+                    { text: "Libertarians argue that determinism is true but we are still morally responsible.", isCorrect: false },
+                    { text: "Libertarians argue that human beings possess genuine, non-determined free will, meaning we could have acted otherwise.", isCorrect: true },
+                    { text: "Libertarians believe that political freedom is more important than physical reality.", isCorrect: false },
+                    { text: "There is no difference; both agree that free will is completely impossible.", isCorrect: false }
+                ],
+                explanation: "Libertarianism is an incompatibilist view. It asserts that determinism is false and that humans have genuine free will, allowing us to make choices that are not completely dictated by prior causes."
+            },
+            {
+                category: "7. Free Will",
+                question: "What is 'Alternative Possibilities' (The PAP Principle) in the metaphysics of free will?",
+                options: [
+                    { text: "The quantum physics theory of parallel dimensions.", isCorrect: false },
+                    { text: "The principle that a person is morally responsible for their action only if they could have done otherwise.", isCorrect: true },
+                    { text: "The creative process of choosing different artistic careers.", isCorrect: false },
+                    { text: "The logical system where a statement can have multiple truth values.", isCorrect: false }
+                ],
+                explanation: "The Principle of Alternative Possibilities (PAP) claims moral responsibility requires choice. If you are forced to do something and literally had no other physical alternative, traditional views hold you cannot be blamed."
+            },
+            {
+                category: "7. Free Will",
+                question: "How do 'Frankfurt Cases' attempt to challenge the Principle of Alternative Possibilities (PAP)?",
+                options: [
+                    { text: "By showing that a person can be morally responsible for an action even if they literally could not have done otherwise.", isCorrect: true },
+                    { text: "By proving that determinism is physically impossible at a quantum level.", isCorrect: false },
+                    { text: "By arguing that nobody is ever responsible for any action under any condition.", isCorrect: false },
+                    { text: "By demonstrating that the brain makes decisions long before our conscious mind is aware of them.", isCorrect: false }
+                ],
+                explanation: "Harry Frankfurt designed scenarios where a hidden controller guarantees a person will make a specific choice (intervening only if they try to choose otherwise). If the person makes that choice on their own, they are responsible—even though they actually had no alternative possibility."
+            },
+
+            // ==================== TOPIC 8: Schools of Thought in Metaphysics ====================
+            {
+                category: "8. Schools of Thought",
+                question: "Which of the following describes the metaphysical school of 'Eliminative Materialism'?",
+                options: [
+                    { text: "The belief that physical objects do not exist and only spirits are real.", isCorrect: false },
+                    { text: "The radical claim that our common-sense mental states (like beliefs, desires, and love) do not exist and will eventually be replaced by neuroscience.", isCorrect: true },
+                    { text: "The practice of recycling physical materials to protect nature.", isCorrect: false },
+                    { text: "The philosophical stance that all matter possesses some level of conscious awareness.", isCorrect: false }
+                ],
+                explanation: "Eliminative Materialists (like Paul and Patricia Churchland) argue that our 'folk psychology' concepts (beliefs, desires) are bad scientific theories. Once brain science is advanced enough, we will eliminate these terms entirely."
             },
             {
                 category: "8. Schools of Thought",
-                question: "What core thesis unites all schools of 'Idealism' in metaphysics?",
+                question: "What is 'Panpsychism' in metaphysical systems of consciousness?",
                 options: [
-                    { text: "That reality is fundamentally material, governed entirely by physical forces.", isCorrect: false },
-                    { text: "That reality is fundamentally mental, spiritual, or constructed by consciousness.", isCorrect: true },
-                    { text: "That we must always strive for optimistic moral outcomes in human affairs.", isCorrect: false },
-                    { text: "That objective knowledge of the external world is completely impossible.", isCorrect: false }
+                    { text: "The fear that technology will eventually take over human thinking.", isCorrect: false },
+                    { text: "The view that mind (or consciousness) is a fundamental, universal feature of all physical matter throughout the universe.", isCorrect: true },
+                    { text: "An ancient religion that worships stars as spiritual deities.", isCorrect: false },
+                    { text: "The belief that thoughts can be transmitted directly between physical brains.", isCorrect: false }
                 ],
-                explanation: "Unlike Materialism, which claims mind comes from matter, Idealism asserts that the ultimate foundation of reality is mental (ideas, minds, or consciousness). Matter is either a product of mind or an illusion."
+                explanation: "Panpsychism suggests that consciousness isn't a complex mystery that suddenly emerged from dead matter. Instead, mind-like properties are a basic ingredient of matter itself, existing even in fundamental particles."
+            },
+            {
+                category: "8. Schools of Thought",
+                question: "What is the core difference between 'Subjective Idealism' and 'Objective Idealism'?",
+                options: [
+                    { text: "Subjective Idealism claims physical objects are just ideas in our minds; Objective Idealism claims they exist as ideas in an absolute, cosmic mind (like God's).", isCorrect: true },
+                    { text: "Subjective Idealism is personal bias, while Objective Idealism is completely scientific.", isCorrect: false },
+                    { text: "Subjective Idealism is focused on political states, whereas Objective is focused on family.", isCorrect: false },
+                    { text: "There is no difference; both terms refer to the identical physical theories.", isCorrect: false }
+                ],
+                explanation: "Subjective Idealism (George Berkeley) says 'to be is to be perceived' (objects disappear if no one looks). Objective Idealism (Hegel) says the universe exists independently of *human* minds because it is structured by an objective, absolute consciousness."
             }
         ];
 
@@ -238,6 +426,11 @@
         const scoreHeadline = document.getElementById('score-headline');
         const scoreSub = document.getElementById('score-sub');
 
+        // Shuffler helper
+        function shuffle(array) {
+            return array.sort(() => Math.random() - 0.5);
+        }
+
         // Init App
         startBtn.addEventListener('click', startQuiz);
         nextBtn.addEventListener('click', handleNext);
@@ -246,6 +439,8 @@
         function startQuiz() {
             startScreen.classList.add('hidden');
             quizScreen.classList.remove('hidden');
+            // Shuffle whole quiz array to keep it exciting!
+            shuffle(quizData);
             loadQuestion();
         }
 
@@ -265,9 +460,14 @@
             progressBar.style.width = `${progressPercent}%`;
             progressText.textContent = `Question ${currentQuestionIndex + 1} of ${quizData.length}`;
 
-            // Populate Options
+            // Populate Options (Shuffled options)
             optionsContainer.innerHTML = '';
-            currentQ.options.forEach((opt, idx) => {
+            
+            // Temporary array of options with original indexes so we can map correctness
+            const shuffledOptions = [...currentQ.options];
+            shuffle(shuffledOptions);
+
+            shuffledOptions.forEach((opt, idx) => {
                 const btn = document.createElement('button');
                 btn.className = "w-full p-4 rounded-xl border border-slate-800 bg-slate-900 hover:bg-slate-800/60 hover:border-slate-700 text-left text-sm font-medium transition duration-150 flex items-start gap-3 active:scale-[0.99]";
                 
@@ -278,12 +478,12 @@
                     <span class="text-slate-300 leading-normal flex-grow pt-0.5">${opt.text}</span>
                 `;
                 
-                btn.addEventListener('click', () => selectOption(btn, opt, currentQ));
+                btn.addEventListener('click', () => selectOption(btn, opt, shuffledOptions, currentQ));
                 optionsContainer.appendChild(btn);
             });
         }
 
-        function selectOption(selectedBtn, opt, question) {
+        function selectOption(selectedBtn, opt, shuffledOptions, question) {
             if (hasAnswered) return;
             hasAnswered = true;
 
@@ -302,7 +502,7 @@
                 
                 // Highlight the correct one
                 allButtons.forEach((btn, idx) => {
-                    if (question.options[idx].isCorrect) {
+                    if (shuffledOptions[idx].isCorrect) {
                         btn.className = "w-full p-4 rounded-xl border-emerald-500/30 bg-emerald-500/10 text-left text-sm font-medium transition duration-150 flex items-start gap-3 border";
                         btn.querySelector('span').className = "flex-shrink-0 w-6 h-6 rounded-md bg-emerald-500 text-white font-bold text-xs flex items-center justify-center";
                     }
@@ -353,20 +553,20 @@
             
             // Dynamic messaging based on score
             if (percentage === 100) {
-                scoreHeadline.textContent = "Absolute Metaphysician!";
+                scoreHeadline.textContent = "Arch-Philosopher!";
                 scoreRing.style.borderColor = "#10b981"; // Emerald
-            } else if (percentage >= 70) {
-                scoreHeadline.textContent = "Excellent Thinker!";
+            } else if (percentage >= 80) {
+                scoreHeadline.textContent = "Outstanding Scholar!";
                 scoreRing.style.borderColor = "#6366f1"; // Indigo
             } else if (percentage >= 50) {
-                scoreHeadline.textContent = "Knowledgeable Seeker";
+                scoreHeadline.textContent = "Inquiring Mind";
                 scoreRing.style.borderColor = "#eab308"; // Yellow
             } else {
-                scoreHeadline.textContent = "Keep Reflecting!";
+                scoreHeadline.textContent = "Novice Ontologist";
                 scoreRing.style.borderColor = "#f43f5e"; // Rose
             }
 
-            scoreSub.textContent = `You answered ${score} out of ${quizData.length} questions correctly.`;
+            scoreSub.textContent = `You scored ${score} out of ${quizData.length} correctly.`;
         }
 
         function restartQuiz() {
@@ -374,6 +574,7 @@
             currentQuestionIndex = 0;
             scoreScreen.classList.add('hidden');
             quizScreen.classList.remove('hidden');
+            shuffle(quizData);
             loadQuestion();
         }
     </script>
